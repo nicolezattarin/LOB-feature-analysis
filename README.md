@@ -1,5 +1,5 @@
 <p align="center">
-<img src="assets/cover.png" width="100%" alt="Histogram of order sizes across 659,568 order book messages, with the two largest peaks at sizes 25 and 50 (units of 10,000)"/>
+<img src="assets/cover.png" width="100%" alt="Painted illustration of a limit order book: stacks of blue bid slips and orange ask slips on either side of a gap, with one of each meeting in the middle"/>
 </p>
 
 # LOB-feature-analysis
