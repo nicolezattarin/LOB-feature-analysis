@@ -104,27 +104,27 @@ The order flow imbalance (OFI) measures the difference between demand and supply
 
 Take two consecutive events, at times $\tau_{n-1}$ and $\tau_n$. For each level $m$, let $b^m$ and $a^m$ be the bid and ask prices, and $r^m$ and $q^m$ the corresponding volumes. The change on each side is:
 
-$$
+```math
 \Delta W^m(\tau_n) = \begin{cases}
 r^m(\tau_n) & \text{if } b^m(\tau_n) > b^m(\tau_{n-1}) \\
 r^m(\tau_n) - r^m(\tau_{n-1}) & \text{if } b^m(\tau_n) = b^m(\tau_{n-1}) \\
 -r^m(\tau_{n-1}) & \text{if } b^m(\tau_n) < b^m(\tau_{n-1})
 \end{cases}
-$$
+```
 
-$$
+```math
 \Delta V^m(\tau_n) = \begin{cases}
 -q^m(\tau_{n-1}) & \text{if } a^m(\tau_n) > a^m(\tau_{n-1}) \\
 q^m(\tau_n) - q^m(\tau_{n-1}) & \text{if } a^m(\tau_n) = a^m(\tau_{n-1}) \\
 q^m(\tau_n) & \text{if } a^m(\tau_n) < a^m(\tau_{n-1})
 \end{cases}
-$$
+```
 
 The imbalance over a time interval is the sum of the differences:
 
-$$
+```math
 \mathrm{MLOFI}^m(t_{k-1}, t_k) = \sum_{\{n \,\mid\, t_{k-1} < \tau_n \le t_k\}} \left[ \Delta W^m(\tau_n) - \Delta V^m(\tau_n) \right]
-$$
+```
 
 The next figures show what can happen to the first two levels of the book. In the first one, a new buy order arrives:
 
@@ -157,17 +157,17 @@ The probability of informed trading (PIN) measures how likely it is that some tr
 
 Once we know the parameters, the PIN is:
 
-$$
+```math
 \mathrm{PIN}_t = \frac{\alpha_t \, \mu}{\alpha_t \, \mu + 2\varepsilon}
-$$
+```
 
 We estimate the parameters with the maximum likelihood method. We divide the day into intervals. In each one, the likelihood of the buy volume $V^B$ and the sell volume $V^S$ is a combination of Poisson distributions $P$:
 
-$$
+```math
 P[V^B, V^S] = (1-\alpha)\, P[V^B, \varepsilon]\, P[V^S, \varepsilon]
 + \alpha \left( \delta\, P[V^B, \varepsilon]\, P[V^S, \mu + \varepsilon]
 + (1-\delta)\, P[V^B, \mu + \varepsilon]\, P[V^S, \varepsilon] \right)
-$$
+```
 
 We then find the parameters that maximize the product of the likelihoods over the whole day.
 
@@ -177,10 +177,10 @@ The volatility of an asset tells us how much its price tends to change, and so h
 
 We can measure the returns at regular time intervals, or once every $n$ market orders. The second option lets us compare assets that trade at different speeds. We use the *realized volatility per trade* [7]. For the bid price $b$, it is:
 
-$$
+```math
 V^b(t_1, \dots, t_n) = \mathrm{std}\left( \left\{ r^b(t_i, t_{i+1}) \mid i = 1, \dots, n-1 \right\} \right),
 \qquad r^b(t_1, t_2) = \log \frac{b(t_2)}{b(t_1)}
-$$
+```
 
 We compute it for both sides, at the best level of the book.
 
