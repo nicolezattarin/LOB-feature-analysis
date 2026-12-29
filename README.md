@@ -1,5 +1,5 @@
 <p align="center">
-<img src="assets/cover.png" width="100%" alt="Painted illustration of a limit order book: stacks of blue bid slips and orange ask slips on either side of a gap, with one of each meeting in the middle"/>
+<img src="assets/cover.png" width="100%" alt="LOB feature analysis: 3D illustration of a limit order book, with teal bid blocks and coral ask blocks on either side of a gap"/>
 </p>
 
 # LOB-feature-analysis
