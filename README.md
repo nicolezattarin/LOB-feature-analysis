@@ -1,5 +1,5 @@
 <p align="center">
-<img src="assets/cover.png" width="100%" alt="LOB feature analysis: order flow imbalance, informed trading and volatility from limit order books"/>
+<img src="assets/cover.png" width="100%" alt="Histogram of order sizes across 659,568 order book messages, with the two largest peaks at sizes 25 and 50 (units of 10,000)"/>
 </p>
 
 # LOB-feature-analysis
