@@ -1,3 +1,7 @@
+<p align="center">
+<img src="assets/cover.png" width="100%" alt="LOB feature analysis: order flow imbalance, informed trading and volatility from limit order books"/>
+</p>
+
 # LOB-feature-analysis
 
 Thanks to Andrea Perin and Federico Graceffa for the patience and help. 
